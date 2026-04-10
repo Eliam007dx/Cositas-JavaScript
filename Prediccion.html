@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> El Oráculo Dinámico</title>
+    <link rel="stylesheet" href="nav.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">Parte 1</a></li>
+            <li><a href="Enigma.html">Parte 2</a></li>
+            <li><a href="Tiempo.html">Parte 3</a></li>
+            <li><a href="Escudo.html">Parte 4</a></li>
+        </ul>
+
+</nav>
+
+<h1>El futuro</h1>
+<button id="btn">Predict</button>
+<p id="text"></p>
+<script>
+    let Futuro = [
+        "Mañana Rodner consigue novia",
+        "El siguiente mes va a haber una lluvia de dinero",
+        "Madara va a decir con o sin sussanoo",
+        "Vivir sin plata es lo mismo que vivir sin honor",
+        "No la pierdas de vista"
+]
+
+document.getElementById("btn").onclick=function() {
+    let NUmalet = Math.floor (Math.random()* Futuro . length) 
+    document.getElementById("text").innerText = Futuro [NUmalet]
+    console.log ("Prediccion realizada con exito")
+}
+    
+</script>
+
+</body>
+</html>

@@ -1,0 +1,59 @@
+body {
+    background-color: #ffebcd;
+    margin: 0; 
+    font-family: sans-serif;
+}
+
+h1 {
+    text-align: center;
+}
+
+nav {
+    background-color: #202020;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+ul {
+    display: flex;
+    padding: 20px;
+    gap: 30px; 
+    justify-content: center;
+    margin: 0;
+}
+
+li {
+    list-style: none;
+}
+
+li a {
+    text-decoration: none;
+    text-align: center;
+    color: #45b7a0; 
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+li a:hover {
+    text-decoration: underline;
+    color: olive;
+}
+
+button {
+    background-color: #45b7a0;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #202020;
+    color: whitesmoke;
+}
+
+
+

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Enigma del Escáner (X-Ray Challenge)</title>
+    <link rel="stylesheet" href="nav.css">
+</head>
+<nav>
+        <ul>
+            <li><a href="index.html">Parte 1</a></li>
+            <li><a href="Tiempo.html">Parte 3</a></li>
+            <li><a href="Escudo.html">Parte 4</a></li>
+            <li><a href="Prediccion.html">Parte 5</a></li>
+         </ul>
+</nav>
+<body>
+    <h1>Escaner</h1>
+
+    <p id="Busqueda"></p>
+
+    <script>
+        
+let entrada = prompt("Escribe cualquier número");
+
+
+while (entrada === "" || isNaN(entrada) || entrada === null) {
+    alert("Eso no es un número. Intenta de nuevo.");
+    entrada = prompt("Escribe cualquier número");
+}
+
+
+let numeroConvertido = Number(entrada);
+
+function Respuesta(valor) {
+
+    return "Bien";
+}
+
+alert("Tu resultado esta: " + Respuesta(numeroConvertido));
+
+document.getElementById("Busqueda").innerHTML = 
+    numeroConvertido + " Tu respuesta es un " + typeof numeroConvertido;
+       
+           
+    </script>
+</body>
+</html>
+
